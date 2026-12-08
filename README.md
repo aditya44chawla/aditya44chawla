@@ -23,7 +23,7 @@ Senior Business & Data Analyst | Business Documentation (PRD, BRD, POC) | Data V
 
 - 🤝 I’m open to collaborate on **Data Visualization (Tableau, Power BI)** and **Business Documentation (PRD, BRD, POC)**  
 
-- 📫 How to reach me: **[adityalumarchawla8@gmail.com](mailto:aditya.tech.analytics@gmail.com)**  
+- 📫 How to reach me: **[adityakumarchawla8@gmail.com](mailto:aditya.tech.analytics@gmail.com)**  
 
 - 📍 Location: **Santa Clara, California**  
 
